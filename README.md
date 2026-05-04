@@ -38,14 +38,12 @@ Projeyi yerelde çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
    ```
 5. Telefonunuzdaki **Expo Go** uygulaması ile QR kodu taratarak projeyi görüntüleyebilirsiniz.
 
-## ⚠️ Önemli Not (Akademik Senaryo)
 
-Uygulamanın **Ayarlar** menüsünde bulunan **"Yedeği Geri Yükle"** butonu, akademik bir senaryoyu simüle etmek amacıyla bilerek **hata verecek şekilde** tasarlanmıştır. Bu buton, hata yakalama (error handling) süreçlerini göstermek için *"KRİTİK HATA: Dosya bulunamadı!"* uyarısını tetiklemektedir.
 
 ## 👤 Geliştirici
 
 **İsim:** Volkan Godak  
-**Öğrenci No:** 123456789  
+**Öğrenci No:** 231118058
 **Ders:** Mobil Uygulama Geliştirme  
 
 ---
